@@ -1,1156 +1,658 @@
-# coissa[
+Scalability.ini{
+[Uploa;
+[FoliageQuality@0]
+foliage.DensityScale=0.0
+grass.DensityScale=0.0
+[FoliageQuality@1]
+foliage.DensityScale=0.0
+grass.DensityScale=0.0
+[FoliageQuality@2]
+foliage.DensityScale=0.0
+grass.DensityScale=0.0
+[FoliageQuality@3]
+foliage.DensityScale=0.0
+grass.DensityScale=0.0
+[FoliageQuality@Cine]
+foliage.DensityScale=0.0
+grass.DensityScale=0.0
+ding Scalability.ini…]()
+}
 
-; Ultimate Engine Tweaks - Created by P40L0
-; If you found it useful, please consider to support my work with a donation: https://www.paypal.com/donate/?hosted_button_id=9N5Z6W6BDTWBE
-; or become a Patron! -> https://www.patreon.com/techoptimized
-; Thank You! 🙏🏻
+Input.ini{
+[/Script/Engine.InputSettings]
+ActionMappings=(ActionName="BuyMenu",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=BackSpace)
+ActionMappings=(ActionName="Chat",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=J)
+ActionMappings=(ActionName="Crouch",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=LeftControl)
+ActionMappings=(ActionName="CycleSwatElementNext",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=MouseScrollUp)
+ActionMappings=(ActionName="CycleSwatElementPrevious",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=MouseScrollDown)
+ActionMappings=(ActionName="CycleVoiceChannel",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=L)
+ActionMappings=(ActionName="CycleVoiceChannelGamepad",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Right)
+ActionMappings=(ActionName="DeployMenu",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=M)
+ActionMappings=(ActionName="DrawBSG",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadFour)
+ActionMappings=(ActionName="DrawC2",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadSix)
+ActionMappings=(ActionName="DrawCSGas",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadOne)
+ActionMappings=(ActionName="DrawDoorjam",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadFive)
+ActionMappings=(ActionName="DrawFlashbang",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadTwo)
+ActionMappings=(ActionName="DrawGrenade",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Three)
+ActionMappings=(ActionName="DrawLongTactical",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Five)
+ActionMappings=(ActionName="DrawMirrorgun",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadThree)
+ActionMappings=(ActionName="DrawMisc",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Six)
+ActionMappings=(ActionName="DrawMultitool",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadNine)
+ActionMappings=(ActionName="DrawOC",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadEight)
+ActionMappings=(ActionName="DrawPrimary",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=One)
+ActionMappings=(ActionName="DrawSecondary",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Two)
+ActionMappings=(ActionName="DrawSting",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadZero)
+ActionMappings=(ActionName="DrawTablet",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadSeven)
+ActionMappings=(ActionName="DrawTacticalDevice",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Four)
+ActionMappings=(ActionName="DropChem",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=C)
+ActionMappings=(ActionName="EnablePushToTalkGamepad",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_LeftShoulder)
+ActionMappings=(ActionName="EscapeMenu",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Escape)
+ActionMappings=(ActionName="EscapeMenu",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_Special_Right)
+ActionMappings=(ActionName="Fire",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_RightTrigger)
+ActionMappings=(ActionName="Fire",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=LeftMouseButton)
+ActionMappings=(ActionName="FireSelect",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=X)
+ActionMappings=(ActionName="FreeLean",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=LeftAlt)
+ActionMappings=(ActionName="FreeLook",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=CapsLock)
+ActionMappings=(ActionName="GamepadADS",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_LeftTrigger)
+ActionMappings=(ActionName="GamepadCloseCommandInterface",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Right)
+ActionMappings=(ActionName="GamepadCollectableToggleInterface",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Top)
+ActionMappings=(ActionName="GamepadCollectableZoomIn",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_RightTrigger)
+ActionMappings=(ActionName="GamepadCollectableZoomOut",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_LeftTrigger)
+ActionMappings=(ActionName="GamepadCommandInterfaceDown",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Down)
+ActionMappings=(ActionName="GamepadCommandInterfaceLeft",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Left)
+ActionMappings=(ActionName="GamepadCommandInterfaceRight",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Right)
+ActionMappings=(ActionName="GamepadCommandInterfaceUp",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Up)
+ActionMappings=(ActionName="GamepadCommandMenuConfirmation",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_RightShoulder)
+ActionMappings=(ActionName="GamepadCommandMenuQueue",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_LeftShoulder)
+ActionMappings=(ActionName="GamepadCommandWheel",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_RightShoulder)
+ActionMappings=(ActionName="GamepadCommandWheelCancel",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Right)
+ActionMappings=(ActionName="GamepadCommandWheelConfirm",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Bottom)
+ActionMappings=(ActionName="GamepadCycleOrLean",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_RightShoulder)
+ActionMappings=(ActionName="GamepadCycleSwatElement",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_RightShoulder)
+ActionMappings=(ActionName="GamepadItemMenuConfirmation",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_LeftShoulder)
+ActionMappings=(ActionName="GamepadItemWheel",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_LeftShoulder)
+ActionMappings=(ActionName="GamepadLeanLeft",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_LeftThumbstick)
+ActionMappings=(ActionName="GamepadLeanRight",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_RightThumbstick)
+ActionMappings=(ActionName="GamepadMelee",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Right)
+ActionMappings=(ActionName="GamepadPushToTalk",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Up)
+ActionMappings=(ActionName="GamepadReload",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Left)
+ActionMappings=(ActionName="GamepadTeamView",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Up)
+ActionMappings=(ActionName="GamepadToggleAltCommands",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_LeftTrigger)
+ActionMappings=(ActionName="GamepadToggleCrouch",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Right)
+ActionMappings=(ActionName="GamepadToggleNightvision",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Top)
+ActionMappings=(ActionName="GamepadToolCycle",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Bottom)
+ActionMappings=(ActionName="GamepadWeaponCycle",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Top)
+ActionMappings=(ActionName="HoldGoCode",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Left)
+ActionMappings=(ActionName="HoldGoCode",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=LeftShift)
+ActionMappings=(ActionName="InstantSurrenderTarget",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=F2)
+ActionMappings=(ActionName="IssueDefaultCommand",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Z)
+ActionMappings=(ActionName="Jump",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=SpaceBar)
+ActionMappings=(ActionName="LaserEyes",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Divide)
+ActionMappings=(ActionName="LowReady",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Delete)
+ActionMappings=(ActionName="LowReadyToggle",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=SpaceBar)
+ActionMappings=(ActionName="Melee",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=B)
+ActionMappings=(ActionName="OpenSwatCommand",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=MiddleMouseButton)
+ActionMappings=(ActionName="OpenTablet",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_Special_Left)
+ActionMappings=(ActionName="OpenTablet",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Tab)
+ActionMappings=(ActionName="PermanentMarker",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=H)
+ActionMappings=(ActionName="PushToTalk",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=V)
+ActionMappings=(ActionName="PushToTalkGamepad",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Up)
+ActionMappings=(ActionName="QuickThrow",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=G)
+ActionMappings=(ActionName="ReadyUp",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Y)
+ActionMappings=(ActionName="ReadyUpGamepad",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Up)
+ActionMappings=(ActionName="Reload/MagCheck",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=R)
+ActionMappings=(ActionName="ReplayDecreasePlaybackSpeed",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Down)
+ActionMappings=(ActionName="ReplayIncreasePlaybackSpeed",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Up)
+ActionMappings=(ActionName="ReplayNextActor",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=E)
+ActionMappings=(ActionName="ReplayPause",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=P)
+ActionMappings=(ActionName="ReplayPreviousActor",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Q)
+ActionMappings=(ActionName="ReplaySkipBackward",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Left)
+ActionMappings=(ActionName="ReplaySkipForward",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Right)
+ActionMappings=(ActionName="ReplayToggleHUD",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=H)
+ActionMappings=(ActionName="SecondaryUse",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=RightMouseButton)
+ActionMappings=(ActionName="SelectElementBlue",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=F6)
+ActionMappings=(ActionName="SelectElementGold",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=F5)
+ActionMappings=(ActionName="SelectElementRed",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=F7)
+ActionMappings=(ActionName="SimpleModMenu_Toggle",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=M)
+ActionMappings=(ActionName="SimpleModMenu_Toggle_Gamepad",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Down)
+ActionMappings=(ActionName="SimpleModMenu_Toggle_HUD",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Slash)
+ActionMappings=(ActionName="SpectateNextPlayer",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Right)
+ActionMappings=(ActionName="SpectateNextPlayer",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Right)
+ActionMappings=(ActionName="SpectatePreviousPlayer",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_DPad_Left)
+ActionMappings=(ActionName="SpectatePreviousPlayer",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Left)
+ActionMappings=(ActionName="SwatInputKeyBack",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Tab)
+ActionMappings=(ActionName="SwatInputKeyEight",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Eight)
+ActionMappings=(ActionName="SwatInputKeyFive",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Five)
+ActionMappings=(ActionName="SwatInputKeyFour",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Four)
+ActionMappings=(ActionName="SwatInputKeyNine",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Nine)
+ActionMappings=(ActionName="SwatInputKeyOne",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=One)
+ActionMappings=(ActionName="SwatInputKeySeven",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Seven)
+ActionMappings=(ActionName="SwatInputKeySix",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Six)
+ActionMappings=(ActionName="SwatInputKeyThree",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Three)
+ActionMappings=(ActionName="SwatInputKeyTwo",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Two)
+ActionMappings=(ActionName="SwitchAmmoType",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=I)
+ActionMappings=(ActionName="SwitchMotivityGait",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Right)
+ActionMappings=(ActionName="SwitchMotivityGait",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadTwo)
+ActionMappings=(ActionName="SwitchMotivityMoveStyle",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Top)
+ActionMappings=(ActionName="SwitchMotivityMoveStyle",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadThree)
+ActionMappings=(ActionName="Tappy_DoorCheck",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=H)
+ActionMappings=(ActionName="Tappy_DoorPull",bShift=True,bCtrl=False,bAlt=False,bCmd=False,Key=MouseScrollDown)
+ActionMappings=(ActionName="Tappy_DoorPush",bShift=True,bCtrl=False,bAlt=False,bCmd=False,Key=MouseScrollUp)
+ActionMappings=(ActionName="Tappy_Point",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=H)
+ActionMappings=(ActionName="Tappy_Tap",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=H)
+ActionMappings=(ActionName="TeamChat",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=K)
+ActionMappings=(ActionName="TeamView",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=T)
+ActionMappings=(ActionName="ToggleADS",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="ToggleAim",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="ToggleCantedSight",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=O)
+ActionMappings=(ActionName="ToggleCrouch",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="ToggleFreeLean",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="ToggleGodModeDev",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=NumPadFour)
+ActionMappings=(ActionName="ToggleHUD",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=F3)
+ActionMappings=(ActionName="ToggleLeanLeft",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="ToggleLeanRight",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="ToggleSecondarySight",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Y)
+ActionMappings=(ActionName="ToggleSprint",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="ToggleUnderbarrel",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=ThumbMouseButton)
+ActionMappings=(ActionName="ToggleWalk",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="Use",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=F)
+ActionMappings=(ActionName="Use",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_FaceButton_Bottom)
+ActionMappings=(ActionName="UseLights",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=L)
+ActionMappings=(ActionName="UseNVG",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=N)
+ActionMappings=(ActionName="UseOnly",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ActionMappings=(ActionName="ViewScoreboard",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Gamepad_Special_Left)
+ActionMappings=(ActionName="ViewScoreboard",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=Tab)
+ActionMappings=(ActionName="VoteNo",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=PageDown)
+ActionMappings=(ActionName="VoteYes",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=PageUp)
+ActionMappings=(ActionName="Walk",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=LeftShift)
+ActionMappings=(ActionName="WeaponOpticZoomDown",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=MouseScrollDown)
+ActionMappings=(ActionName="WeaponOpticZoomUp",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=MouseScrollUp)
+ActionMappings=(ActionName="Yell",bShift=False,bCtrl=False,bAlt=False,bCmd=False,Key=None)
+ConsoleKeys=Caret
+ConsoleKeys=F12
+ConsoleKeys=F11
+ConsoleKeys=Tilde
+ConsoleKeys=F10
+}
 
-;============================================================
-;================== ENGINE SETTINGS =========================
-;============================================================
-[/Script/Engine.Engine]
-bAllowMultiThreadedShaderCompile=1
-vm.FreeUnoptimizedByteCode=1
-vm.OptimizeVMByteCode=1
+GameUserSettings.ini{
+[Up[ScalabilityGroups]
+sg.ResolutionQuality=60
+sg.ViewDistanceQuality=0
+sg.ShadowQuality=1
+sg.PostProcessQuality=0
+sg.TextureQuality=0
+sg.EffectsQuality=0
+sg.FoliageQuality=0
+sg.ShadingQuality=0
+sg.GlobalIlluminationQuality=0
+sg.ReflectionQuality=0
+sg.LandscapeQuality=0
+sg.AntiAliasingQuality=0
 
-;============================================================
-;================== RENDERER SETTINGS =======================
-;============================================================
+[/Script/ReadyOrNot.ReadyOrNotGameUserSettings]
+bRayTracingEnabled=False
+bRayTracingReflectionsEnabled=False
+bRayTracingShadowsEnabled=False
+bRayTracingAmbientOcclusionEnabled=False
+ViewDistanceQuality=0
+AntiAliasingQuality=0
+ShadowQuality=1
+PostProcessQuality=0
+TextureQuality=0
+EffectsQuality=0
+GlobalIlluminationQuality=0
+ReflectionQuality=0
+MaxShellsInWorld=0
+MaxShellLifeTime=0.000000
+WorldDecalScreenFadeSize=0.000000
+WorldDecalDensity=0.000000
+bEnablePerObjectShadows=True
+bMirrorReflectionEnabled=False
+bMirrorInLobbyOnly=True
+bWorldDecalsEnabled=False
+MirrorFPS=30.000000
+PiPFPS=15.000000
+bTeamViewFPSEnabled=True
+bPiPFPSEnabled=True
+TeamViewFPS=60
+bDepthOfField=False
+bMotionBlur=False
+MotionBlurStrength=0.000000
+PiPResolutionScale=0.250000
+bBounceLightEnabled=False
+bFlashlightShadowsEnabled=False
+MirrorReflectionSettings=(MirrorResolutionScale=0.300000,bShowAntiAliasing=False,bShowDecals=False,bShowDynamicShadows=False)
+InitialOptionsIsSet=False
+bUseMeshPainting=True
+GraphicsPresetIndex=0
+DlssQualitySetting=7
+FrameGenerationSetting=0
+FSRQualitySetting=0
+bFrameLimitEnabled=False
+ReflexMode=0
+bReflexGameToRenderLatencyInMSEnabled=False
+bReflexGameLatencyInMSEnabled=False
+bReflexRenderLatencyInMSEnabled=False
+bReflexFlashIndicatorEnabled=False
+bUseVSync=False
+bUseDynamicResolution=False
+ResolutionSizeX=2560
+ResolutionSizeY=1080
+LastUserConfirmedResolutionSizeX=2560
+LastUserConfirmedResolutionSizeY=1080
+WindowPosX=-1
+WindowPosY=-1
+FullscreenMode=1
+LastConfirmedFullscreenMode=1
+PreferredFullscreenMode=1
+Version=5
+AudioQualityLevel=0
+LastConfirmedAudioQualityLevel=0
+FrameRateLimit=0.000000
+DesiredScreenWidth=1536
+DesiredScreenHeight=648
+LastUserConfirmedDesiredScreenWidth=1536
+LastUserConfirmedDesiredScreenHeight=648
+LastRecommendedScreenWidth=-1.000000
+LastRecommendedScreenHeight=-1.000000
+bUseHDRDisplayOutput=False
+HDRDisplayOutputNits=1000
+AudioMixPreset=Stereo
+VOIPAlwaysOn=False
+DefaultVOIPChannel=VT_Team
+bHitmarkerSfxEnabled=True
+MouseSensitivity=0.250000
+FreelookSensitivity=1.000000
+GamepadLookSensitivityVertical=0.550000
+GamepadLookSensitivityHorizontal=0.550000
+GamepadAimSensitivityVertical=0.400000
+GamepadAimSensitivityHorizontal=0.400000
+GamepadLookSensitivitySpeedUp=2.000000
+GamepadMovementInnerDeadzone=0.100000
+GamepadLookInnerDeadzone=0.100000
+GyroVerticalLookSensitivity=1.000000
+GyroHorizontalLookSensitivity=1.000000
+GyroVerticalAimSensitivity=1.000000
+GyroHorizontalAimSensitivity=1.000000
+AimAssistIntensity=high
+RadialMenuUseLeftStick=True
+bUseCommandMenuForGamepad=False
+RadialMenuConfirmationPreset=Bumper
+GyroActiveMode=always
+ForceFeedbackEnabled=True
+ForceFeedbackIntensity=1.000000
+SpeakerIntensity=1.000000
+TargetLocale=en
+FieldOfView=114.000000
+WeaponFieldOfView=111.000000
+WeaponFOVPreset=Custom
+bUseVerticalFOV=False
+LadderRollSensitivity=2.000000
+bToggleADS=False
+bHoldCrouch=False
+bPS5AdaptiveFireTriggers=True
+bPS5AdaptiveAimTriggers=True
+bTogglePS5Gyro=False
+bInvertStickLayout=False
+bSwitchBumpersTriggers=False
+bInvertButtonLayout=False
+bInvertTriggersLayout=False
+bInvertGyroVertical=False
+bInvertGyroHorizontal=False
+bUsingAlternateControls=False
+LastConnectedServerIP=
+IconScale=1.000000
+QuickThrowScale=1.000000
+FireModeDisplayOption=1
+bShowFPS=False
+bShowHUD=True
+bShowCompass=False
+bShowWeaponHUD=True
+bShowMagazineHUD=True
+bShowChat=True
+bEnableHUDSwaying=True
+bShowHotkeyHints=True
+bShowHealthIcons=True
+bShowCommandContextHint=True
+bZoomADS=True
+bSendMapStatistics=False
+ScoreReadoutMode=AllScores
+DefaultCommand=SC_FallIn
+DefaultDoorUnknownCommand=SC_StackUp
+DefaultDoorOpenCommand=SC_MoveAndClear
+DefaultDoorLockedCommand=SC_PickLock
+DefaultDoorUnlockedCommand=SC_OpenAndClear
+DefaultCommandOption=0
+DefaultDoorUnknownCommandOption=0
+DefaultDoorOpenCommandOption=3
+DefaultDoorLockedCommandOption=0
+DefaultDoorUnlockedCommandOption=0
+bCurvedHUD=False
+b2DReloadIcons=False
+bShowPlayerNamePlates=False
+bShowPlayerIcon=False
+bShowTeamStatus=True
+SafeZoneX=0.300000
+SafeZoneY=0.200000
+Gamma=2.200000
+bShowButtonPrompts=True
+bInvertMousePitch=False
+bInvertMouseYaw=False
+bInvertGamepadHorizontal=False
+bInvertGamepadVertical=False
+bExperimentalFeatures=True
+bShowControlsOnScreen=True
+bShowHesitationBar=True
+MicInputGain=1.000000
+InputAudioDevice=Microphone (Voicemod Virtual Audio Device (WDM))
+ItemSelectionInterface=Panel
+GrenadeThrowType=GUT_QuickGrenadeThrow
+ShotgunLoadType=SRT_MultiLoad
+EmptyMagReloadType=FastReload
+OptiwandViewMode=Fullscreen
+DMOAddress=
+DMOGameMode=tow
+DMOTeamType=TT_NONE
+bUseHighReadyStyle=False
+bServerSideChecksum=True
+bJoinModdedServers=False
+bAllowModdedPlayers=False
+bCrossplayEnabled=False
+ColorVisionDeficiency=NormalVision
+ColorVisionDeficiencyStrength=1.000000
+bHighlightWeapons=True
+bWorldSpaceActionPrompts=True
+InterfaceAspectRatio=0.000000
+bEnableSubtitles=True
+SubtitlesSize=Small
+SubtitlesLocale=en
+SubtitlesBackgroundOpacity=0.000000
+SubtitlesSpeed=1.000000
+bReplayEnabled=False
+UserInterfaceScale=1.000000
+bDebugOverlayEnabled=False
+LastCPUBenchmarkResult=-1.000000
+LastGPUBenchmarkMultiplier=1.000000
+LastGPUBenchmarkResult=-1.000000
+HostRegion=(TagName="Region.Name.NorthAmericaEast")
+PreferredRegions=(GameplayTags=((TagName="Region.Name.EuropeEast"),(TagName="Region.Name.EuropeWest"),(TagName="Region.Name.NorthAmericaEast"),(TagName="Region.Name.NorthAmericaWest"),(TagName="Region.Name.Oceania"),(TagName="Region.Name.SoutheastAsia")))
+bStationQuickplay=False
+HandheldUserInterfaceScale=1.000000
+DisabledInputs=()
+ConfigVersion=3
+
+[/Script/Engine.GameUserSettings]
+bUseDesiredScreenHeight=False
+
+loading GameUserSettings.ini…]()
+}
+
+
+Engine.ini{
+[U[SystemSettings]
+r.VSync=0
+r.ScreenPercentage=60
+r.SecondaryScreenPercentage.GameViewport=50
+
 [/Script/Engine.RendererSettings]
-; Post Processing Settings
-r.FilmGrain=0                                  ; Delete this if you want to keep original Film Grain (both from here & [ConsoleVariables] section at the bottom)
-r.Tonemapper.GrainQuantization=1               ; Delete this if you want to keep original Film Grain (both from here & [ConsoleVariables] section at the bottom)
-r.MotionBlur.Amount=0.25                       ; Delete this if you want to keep original Motion Blur (both from here & [ConsoleVariables] section at the bottom)
-r.MotionBlur.Max=0.40                          ; Delete this if you want to keep original Motion Blur (both from here & [ConsoleVariables] section at the bottom)
-r.MotionBlurPause=1                            ; Delete this if you want to keep original Motion Blur (both from here & [ConsoleVariables] section at the bottom)
-r.MotionBlurPerObjectSize=0.6                  ; Delete this if you want to keep original Motion Blur (both from here & [ConsoleVariables] section at the bottom)
-r.MotionBlurQuality=4                          ; Delete this if you want to keep original Motion Blur (both from here & [ConsoleVariables] section at the bottom)
-r.MotionBlur.Scale=1.0                         ; Delete this if you want to keep original Motion Blur (both from here & [ConsoleVariables] section at the bottom)
-r.MotionBlur.Separate=1                        ; Delete this if you want to keep original Motion Blur (both from here & [ConsoleVariables] section at the bottom)
-r.NT.Lens.ChromaticAberration.Intensity=0      ; Delete this if you want to keep Chromatic Aberration (both from here & [ConsoleVariables] section at the bottom)
-r.SceneColorFringe.Max=0                       ; Delete this if you want to keep Chromatic Aberration (both from here & [ConsoleVariables] section at the bottom)
-r.SceneColorFringeQuality=0                    ; Delete this if you want to keep Chromatic Aberration (both from here & [ConsoleVariables] section at the bottom)
-r.MaxAnisotropy=16
-r.Tonemapper.Sharpen=1.5
-
-; TAA Settings
-r.AntiAliasingMethod=2
-r.DefaultFeature.AntiAliasing=2
-r.PostProcessAAQuality=4
-r.TemporalAA.Algorithm=1
-r.TemporalAACatmullRom=0
-r.TemporalAACurrentFrameWeight=0.2
-r.TemporalAAFilterSize=0.7
-r.TemporalAASamples=8
-r.TemporalAASharpness=0
-r.TemporalAA.Upsampling=1
-
-; DLSS/FSR/XeSS/TSR Settings
-r.FidelityFX.FSR.RCAS=0
-r.FidelityFX.FSR2.Sharpness=0.0
-r.FidelityFX.FSR3.Sharpness=0.0
-r.FidelityFX.FSR4.Sharpness=0.0
-r.FidelityFX.RCAS.Sharpness=0
-r.FidelityFX.RCAS=0
-r.NGX.DLSS.DilateMotionVectors=0
-r.NGX.DLSS.PreferNISSharpen=0
-r.NGX.DLSS.Sharpness=0
-r.NIS.Enable=0
-r.Streamline.DilateMotionVectors=0
-r.Streamline.NIS.Sharpness=0
-r.Streamline.DLSS.Sharpness=0
-r.Streamline.XeSS.Sharpness=0
-r.TSR.ShadingRejection.Flickering.Period=3
-r.TSR.ShadingRejection.Flickering=1
-r.TSR.Velocity.Extrapolation=1
-r.Velocity.Enable=1
-r.Velocity.OutputTranslucentClippedDepth.Supported=1
-r.Velocity.TemporalResponsiveness.Supported=1
-
-; Async & Pipeline functions
-r.AOAsyncBuildQueue=1
-r.AsyncCompute.AdaptiveBuffer=1
-r.AsyncCompute.ParallelDispatch=1
-r.AsyncCompute=1
-r.AsyncCreateLightPrimitiveInteractions=1
-r.AsyncPipelineCompile=1
-r.Bloom.AsyncCompute=1
-r.CompileShadersForDevelopment=0
-r.CookOutUnusedDetailModeComponents=1
-r.D3D.RemoveUnusedInterpolators=1
-r.EnableAsyncComputeVolumetricFog=1
-r.UseAsyncShaderPrecompilation=1
-
-; GPU Crash Management
-r.D3D12.GPUCrashDebuggingMode=0
-r.D3D12.GPUTimeout=0
-r.GPUCrash.Collectionenable=0
-r.GPUCrash.DataDepth=0
-r.GPUCrashDebugging.Aftermath.Callstack=0
-r.GPUCrashDebugging.Aftermath.Markers=0
-r.GPUCrashDebugging=0
-r.GPUCrashDump=0
-r.GPUDefrag.MaxRelocations=10
-
-; RHI & Threading
-r.GraphicsThread.EnableBackgroundThreads=1
-r.GraphicsThread.UseThreadedDestruction=1
-r.GTSyncType=2
-r.RHICmdUseParallelAlgorithms=1
-r.RHICmdUseThread=1
-r.RHIThread.Priority=2
-r.RHIThread=1
-
-; RHI Sync & Caching
-RHI.ResourceTableCaching=1
-RHI.SyncAllowEarlyKick=1
-RHI.SyncThreshold=512
-
-; Other RHI Settings
-r.RHI.UseParallelDispatch=1
-r.RHICmdBuffer.EnableThreadedCompletion=1
-r.RHICmdBypass=0
-
-; RDG
-r.RDG.AsyncClothTick=1
-r.RDG.AsyncPipelineCompile=1
-r.RDG.ParallelExecute=1
-r.RDG.ParallelUpdateRenderGraph=1
-
-; I/O & Virtual Textures
-r.IO.DirectStorage.BatchingGranularity=64
-r.IO.DirectStorage.MinSizeKB=1024
-r.IO.UseDirectStorage=1
-r.IO.VirtualTextures=1
-
-; Lumen Settings
-r.Lumen.ASVGF.AsyncCompute=1
-r.Lumen.DiffuseIndirect.AsyncCompute=1
-r.Lumen.HardwareRayTracing.AsyncCompute=1
-r.Lumen.HardwareRayTracing.ShaderExecutionReordering=1
-r.Lumen.Reflections.RadianceCache=1
-r.Lumen.ScreenProbeGather.AsyncCompute=1
-r.Lumen.ScreenProbeGather.StochasticInterpolation=1
-r.Lumen.ScreenProbeGather.TemporalFilterProbes=1
-r.LumenScene.DirectLighting.OffscreenShadowing.TraceMeshSDFs=0
-r.LumenScene.FarField.OcclusionOnly=1
-r.LumenScene.Lighting.AsyncCompute=1
-r.LumenScene.MeshCardsPerTask=384
-r.LumenScene.ParallelUpdate=1
-r.LumenScene.PrimitivesPerTask=384
-r.LumenScene.SurfaceCache.Feedback.MinPageHits=32.0
-r.LumenScene.SurfaceCache.MaxFramesPerUpdate=4
-r.LumenScene.SurfaceCache.RemovesPerFrame=128
-
-; MegaLights
-r.MegaLights.AsyncCompute.GenerateSamples=1
-r.MegaLights.AsyncCompute.Volume=1
-r.MegaLights.DirectionalLights=0
-r.MegaLights.RayTracing.SER=1
-r.MegaLights.Shadow.Cache.MaxAge=8
-r.MegaLights.Shadow.Cache=1
-r.MegaLights.Volume.GridPixelSize=16
-r.Shadow.Virtual.MegaLights.Cache=1
-r.StochasticLighting.AsyncCompute=1
-
-; Nanite Settings
-r.Nanite.Builder.AsyncHelpers=1
-r.Nanite.CompressedStreamingPages=1
-r.Nanite.Culling.MinLOD=1
-r.Nanite.LargePageRectThreshold=512
-r.Nanite.MaterialVisibility.Async=1
-r.Nanite.MaxPixelsPerEdge=1.5
-r.Nanite.PrimeHZB=1
-r.Nanite.Streaming.Async=1
-r.Nanite.Streaming.AsyncCompute=1
-r.Nanite.Streaming.MaxPageInstallsPerFrame=32
-r.Nanite.Streaming.MaxPendingPages=32
-r.Nanite.VSMMeshShaderRasterization=1
-
-; Parallel Computing Settings
-r.FogDensityVolumes.Parallel=1
-r.ParallelAnimationCacheConversion=1
-r.ParallelAnimationCacheConversionAsync=1
-r.ParallelAnimationCacheStreaming=1
-r.ParallelAnimationCompression=1
-r.ParallelAnimationCompressionAsync=1
-r.ParallelAnimationEvaluation=1
-r.ParallelAnimationRetargeting=1
-r.ParallelAnimationRetargetingAsync=1
-r.ParallelAnimationStreaming=1
-r.ParallelAnimationStreamingAsync=1
-r.ParallelAnimationUpdate=1
-r.ParallelAsyncComputeSkinCache=1
-r.ParallelAsyncComputeTranslucency=1
-r.ParallelBasePass=1
-r.ParallelBatchDispatch=1
-r.ParallelCulling=1
-r.ParallelDestruction=1
-r.ParallelDistanceField=1
-r.ParallelDistributedScene=1
-r.ParallelGraphics=1
-r.ParallelInitViews=1
-r.ParallelLandscapeLayerUpdate=1
-r.ParallelLandscapeSplatAtlas=1
-r.ParallelLandscapeSplineSegmentCalc=1
-r.ParallelLandscapeSplineUpdate=1
-r.ParallelLightingBuild=1
-r.ParallelLightingComposition=1
-r.ParallelLightingInject=1
-r.ParallelLightingPropagation=1
-r.ParallelLightingSetup=1
-r.ParallelMeshBuildUseJobCulling=1
-r.ParallelMeshBuildUseJobMerging=1
-r.ParallelMeshDrawCommands=1
-r.ParallelMeshMerge=1
-r.ParallelMeshProcessing=1
-r.ParallelNavBoundsCalc=1
-r.ParallelNavBoundsInit=1
-r.ParallelNavBoundsUpdate=1
-r.ParallelNavOctreeUpdate=1
-r.ParallelParticleUpdate=1
-r.ParallelPhysicsScene=1
-r.ParallelPhysicsStepAsync=1
-r.ParallelPostProcessing=1
-r.ParallelPrePass=1
-r.ParallelReflectionCaptures=1
-r.ParallelReflectionEnvironment=1
-r.ParallelRendering=1
-r.ParallelRenderUploads=1
-r.ParallelSceneCapture=1
-r.ParallelSceneColorGather=1
-r.ParallelShaderCompile=1
-r.ParallelSkeletalClothBoundsCalc=1
-r.ParallelSkeletalClothGather=1
-r.ParallelSkeletalClothPrepareSim=1
-r.ParallelSkeletalClothSimulate=1
-r.ParallelSkeletalClothSkinning=1
-r.ParallelSkeletalClothUpdate=1
-r.ParallelSkeletalClothUpdateBounds=1
-r.ParallelSkeletalClothUpdateVerts=1
-r.ParallelTaskShaderCompilation=1
-r.ParallelTonemapping=1
-r.ParallelTranslucency=1
-r.ParallelVelocity=1
-r.ParallelZPrepass=1
-a.ParallelAnimEvaluation=1
-a.ParallelAnimInterpolation=1
-a.ParallelAnimUpdate=1
-a.ParallelBlendSpaceEvaluation=1
-a.ParallelTransitionEvaluation=1
-ai.AllowParallelQueries=1
-r.DistanceFields.ParallelAtlasUpdate=1
-r.DistanceFields.ParallelBuild=1
-r.DistanceFields.ParallelCulling=1
-r.Grass.ParallelCull=1
-r.HZBOcclusion.Parallel=1
-r.Landscape.ParallelSectionUpdate=1
-r.Materials.ParallelCaching=1
-r.Materials.ParallelCompile=1
-r.Materials.ParallelUpdate=1
-r.MeshDrawCommands.ParallelPassSetup=1
-r.MeshDrawCommands.UseParallelPassSetup=1
-r.Occlusion.ParallelPrimFetch=1
-
-
-; Pipeline & Target
-r.PipelineStateCache.AsyncCompileAfterTypes=1
-r.PreTileTextures=1
-r.RDG.AsyncCompute=1
-r.Renderer.UseGPUInstancing=1
-
-; Render Thread
-r.RenderThread.EnableTaskGraphThread=1
-r.RenderThread.Priority=2
-
-; Shader Stats
-r.ShaderLibrary.PrintExtendedStats=0
-
-; Shadows & Atmosphere
-r.RayTracing.Shadows.EnableTwoSidedGeometry=0
-r.Shadow.CacheWPOPrimitives=1
-r.Shadow.CSMCaching=1
-r.Shadow.Virtual.Cache.AllocateViaLRU=1
-r.Shadow.Virtual.Cache.MaxLightAgeSinceLastRequest=8
-r.Shadow.Virtual.Cache.StaticSeparate=1
-r.Shadow.Virtual.NonNanite.IncludeInCoarsePages=0
-r.Shadow.Virtual.ParallelBuild=1
-r.Shadow.Virtual.ParallelProjection=1
-r.Shadow.Virtual.SMRT.SamplesPerRayDirectional=4
-r.Shadow.Virtual.SMRT.SamplesPerRayLocal=4
-r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque=1
-r.SSS.Burley.EnableProfileIdCache=1
-
-; Virtual Textures
-r.VT.ParallelFeedbackTasks=1
-
-; Texture Streaming & Thread Pool
-r.TextureStreaming.DiscardUnusedMips=1
-r.TextureStreaming.UseBackgroundThreadPool=1
-r.TextureStreaming.UseDeferredLock=1
-r.TextureStreaming=1
-r.ThreadPool.BackgroundThreadPriority=0
-r.ThreadPool.EnableBackgroundThreads=1
-r.ThreadPool.EnableHighPriorityThreads=1
-
-; Streaming
-r.Streaming.AmortizeCPUToGPUCopy=1
-r.Streaming.BuildTextureStreamingDataOnLoad=1
-r.Streaming.DefragDynamicBounds=1
-r.Streaming.EnableAssetUpdateAbandons=1
-r.Streaming.FramesForFullUpdate=2
-r.Streaming.LimitPoolSizeToVRAM=1
-r.Streaming.MinMipForSplitRequest=0
-r.Streaming.StressTest.ExtraAsyncLatency=0
-r.Streaming.UseAsyncRequestsForDDC=1
-r.Streaming.UseBackgroundThreadPool=1
-r.Streaming.UseFixedPoolSize=0
-r.Streaming.UseNewMetrics=1
-r.Streaming.UsePerTextureBias=1
-
-;---------------------- Miscellaneous ----------------------
-r.AllowMultiThreadedShaderCreation=1
-r.DontLimitOnBattery=1
-r.EnableMultiThreadedRendering=1
-r.GPUDefrag.MaxRelocationsPerFrame=5
-r.InstanceCulling.OcclusionCull=1
-r.ThreadedShaderCompilation=1
-r.VolumetricFog.GridPixelSize=16
-
-;============================================================
-;================== DX12 SETTINGS ===========================
-;============================================================
-[/Script/D3D12RHI.D3D12Options]
-D3D12.AFRUseFramePacing=1
-D3D12.Aftermath=0
-D3D12.AllowPoolAllocateIndirectArgBuffers=1
-D3D12.AsyncDeferredDeletion=1
-D3D12.ExecuteContextInParallel=1
-D3D12.ForceThirtyHz=0
-D3D12.InsertOuterOcclusionQuery=1
-D3D12.MaxCommandsPerCommandList=20000
-D3D12.MaximumFrameLatency=1
-D3D12.MultithreadedCommandListBuilding=1
-D3D12.PSO.DiskCache=1
-D3D12.PSO.DriverOptimizedDiskCache=1
-D3D12.RayTracing.AllowSpecializedStateObjects=0
-D3D12.ResidencyManagement=1
-D3D12.VRAMBufferPoolDefrag=1
-D3D12.VRAMBufferPoolDefrag.MaxCopySizePerFrame=16777216
-D3D12.VRAMTexturePoolDefrag=1
-D3D12.VRAMTexturePoolDefrag.MaxCopySizePerFrame=16777216
-
-;============================================================
-;================== TEXTURE STREAMING =======================
-;============================================================
-[TextureStreaming]
-PoolSizeVRAMPercentage=70
-
-;============================================================
-;================== STREAMING SETTINGS ======================
-;============================================================
-[/Script/Engine.StreamingSettings]
-r.Streaming.Boost=1
-r.Streaming.FullyLoadUsedTextures=0
-r.Streaming.MinFudgeFactor=0.5
-r.Streaming.PredictiveBoost=1
-r.Streaming.PredictiveBoostHintSize=512
-r.Streaming.UseMaterialDataStreaming=1
-s.AdaptiveAddToWorld.Enabled=1
-s.AllowParallelUObjectCreationFromRequests=1
-s.AsyncLoadingThreadEnabled=1
-s.AsyncLoadingThreadPriority=2
-s.AsyncLoadingTimeLimit=3.0
-s.GroupedComponentMovement.Enable=1
-s.IoDispatcherUseAsyncPriority=1
-s.MaxIncomingRequestsToStall=1
-s.MaxLevelRequestsAtOnceWhileInMatch=4
-s.MaxReadyRequestsToStallMB=0
-s.MinBulkDataSizeForAsyncLoading=0
-s.PriorityAsyncLoadingExtraTime=0.0
-s.PriorityLevelStreamingActorsUpdateExtraTime=0.0
-s.ProcessPrestreamingRequests=1
-s.Zen.AllowAsyncIO=1
-wp.Runtime.HLOD.WarmupEnabled=1
-wp.Runtime.HLOD.WarmupNanite=1
-wp.Runtime.HLOD.WarmupVT=1
-wp.Runtime.HLODStreaming.Async=1
-wp.Runtime.HLODStreaming=1
-wp.Runtime.LevelStreamingContinuouslyIncrementalGCWhileLevelsPendingPurgeForWP=128
-wp.Runtime.PartitionStreaming.Async=1
-wp.Runtime.UpdateStreaming.UseAsyncWorkloadProfile=1
-wp.Runtime.UpdateStreamingStateTimeLimit=0.25
-
-;============================================================
-;================== NIAGARA SETTINGS ========================
-;============================================================
-[/Script/Niagara.NiagaraSettings]
-fx.Niagara.GpuComputeDebug.DrawDebugEnabled=0
-fx.Niagara.WarnComponentRenderCount=999999
-fx.NiagaraAllowRuntimeScalabilityChanges=1
-fx.NiagaraBatcher.FreeBufferEarly=0
-fx.NiagaraParallelSpawn=1
-fx.NiagaraParallelUpdate=1
-fx.NiagaraRuntimeCycleHistorySize=30
-
-;============================================================
-;================== GARBAGE COLLECTION SETTINGS =============
-;============================================================
-[/Script/Engine.GarbageCollectionSettings]
-gc.AllowParallelDestruction=1
-gc.AllowParallelGC=1
-gc.CreateGCClusters=1
-gc.MultithreadedDestructionEnabled=1
-r.bForceGCAfterLevelStreamedOut=0
-
-;============================================================
-;================== SHADER COMPILER SETTINGS ================
-;============================================================
-[ShaderCompiler]
-bAllowAsynchronousShaderCompiling=1
-bAllowCompilingThroughWorkerThreads=1
-bAsyncShaderCompileWorkerThreads=1
-bEnableOptimizedShaderCompilation=1
-NumUnusedShaderCompilingThreads=2
-r.GPUDefrag.AllowOverlappedMoves=1
-r.GPUDefrag.EnableTimeLimits=1
-
-;============================================================
-;================== SHADER PIPELINE CACHE ===================
-;============================================================
-[ShaderPipelineCache]
-r.ShaderPipelineCache.AsyncCompileRate=32
-r.ShaderPipelineCache.BackgroundBatchSize=4
-r.ShaderPipelineCache.BatchSize=30
-r.ShaderPipelineCache.BatchTime=16
-r.ShaderPipelineCache.Enabled=1
-r.ShaderPipelineCache.GameFileMaskEnabled=1
-r.ShaderPipelineCache.PrecompileBatchSize=30
-r.ShaderPipelineCache.PrecompileBatchTime=16
-r.ShaderPipelineCache.PrecompileFrameTime=50
-r.ShaderPipelineCache.StartupCache=1
-
-;============================================================
-;================== DEV OPTIONS: SHADERS ====================
-;============================================================
-[DevOptions.Shaders]
-bAllowShaderCompilingWorker=1
-bOptimizeForLocalShaderBuilds=1
-bUseBackgroundCompiling=1
-WorkerThreadPriority=0
-
-;============================================================
-;================== INPUT SETTINGS ==========================
-;============================================================
-[Engine.InputSettings]
-bDisableMouseAcceleration=1
-bEnableMouseSmoothing=0
-bRawMouseInput=1
-bViewAccelerationEnabled=0
-RawMouseInputEnabled=1
-
-;============================================================
-;================== RENDERING THREAD SETTINGS ===============
-;============================================================
-[RenderingThread]
-bAllowAsyncRenderThreadUpdates=1
-bAllowThreadedRendering=1
-
-;============================================================
-;================== PHYSICS SETTINGS ========================
-;============================================================
-[Physics]
-p.AsyncSceneEnabled=1
-p.Chaos.PerParticleCollision.ISPC=1
-p.Chaos.Solver.Joint.UseSimd=1
-p.Chaos.Spherical.ISPC=1
-p.Chaos.Spring.ISPC=1
-p.Chaos.TriangleMesh.ISPC=1
-p.Chaos.VelocityField.ISPC=1
-p.Chaos.VisualDebuggerEnable=0
-
-;============================================================
-;================== AUDIO SETTINGS ==========================
-;============================================================
-[/Script/Engine.AudioSettings]
-PlatformFormat=OGG
-PlatformStreamingFormat=OGG
-
-;============================================================
-;================== AUDIO (AK) SETTINGS =====================
-;============================================================
-[/Script/AKAudio.AkSettings]
-bEnableMultiCoreRendering=1
-
-;============================================================
-;================== CRASH REPORT CLIENT =====================
-;============================================================
-[CrashReportClient]
-bAgreeToCrashUpload=0
-bImplicitSend=0
-
-;============================================================
-;================== LOG SETTINGS ============================
-;============================================================
-[Core.Log]
-Global=all off
-LogAI=all off
-LogAnalytics=all off
-LogAnimation=all off
-LogAudio=all off
-LogAudioCaptureCore=all off
-LogAudioMixer=all off
-LogBlueprint=all off
-LogChaosDD=all off
-LogConfig=all off
-LogCore=all off
-LogDerivedDataCache=all off
-LogDeviceProfileManager=all off
-LogEOSSDK=all off
-LogFab=all off
-LogFileCache=all off
-LogInit=all off
-LogInput=all off
-LogInteractiveProcess=all off
-LogLevelSequenceEditor=all off
-LogLinker=all off
-LogMemory=all off
-LogMemoryProfiler=all off
-LogMeshMerging=all off
-LogMeshReduction=all off
-LogMetaSound=all off
-LogNFORDenoise=all off
-LogNetwork=all off
-LogNetworkingProfiler=all off
-LogNiagara=all off
-LogNiagaraDebuggerClient=all off
-LogNNEDenoiser=all off
-LogNNERuntimeORT=all off
-LogOnline=all off
-LogOnlineEntitlement=all off
-LogOnlineEvents=all off
-LogOnlineFriend=all off
-LogOnlineGame=all off
-LogOnlineIdentity=all off
-LogOnlinePresence=all off
-LogOnlineSession=all off
-LogOnlineTitleFile=all off
-LogOnlineUser=all off
-LogPakFile=all off
-LogPhysics=all off
-LogPluginManager=all off
-LogPython=all off
-LogRenderTargetPool=all off
-LogRenderer=all off
-LogRendererCore=all off
-LogShaderCompiler=all off
-LogShaderCompilers=all off
-LogSlate=all off
-LogSourceControl=all off
-LogStreaming=all off
-LogStudioTelemetry=all off
-LogTargetPlatformManager=all off
-LogTelemetry=all off
-LogTemp=all off
-LogTextureEncodingSettings=all off
-LogTextureFormatManager=all off
-LogTextureFormatOodle=all off
-LogTimingProfiler=all off
-LogUObject=all off
-LogUObjectArray=all off
-LogUsd=all off
-LogVRS=all off
-LogVirtualization=all off
-LogWindows=all off
-LogWindowsTextInputMethodSystem=all off
-LogWorldPartition=all off
-LogXGEController=all off
-LogZenServiceInstance=all off
-PixWinPlugin=all off
-RenderDocPlugin=all off
-
-;============================================================
-;================== ERROR HANDLING ==========================
-;============================================================
-[Engine.ErrorHandling]
-bPromptForRemoteDebugging=0
-bPromptForRemoteDebugOnEnsure=0
-
-;============================================================
-;================== TELEMETRY SETTINGS ======================
-;============================================================
-[/Script/WInstrumentedProfilersSettings.WTelemetrySettings]
-bEnableTelemetry=0
-
-;============================================================
-;================== HYDRA CRASH HANDLER =====================
-;============================================================
-[FATHydraCrashHandler]
-LogCrashReportHydra=0
-LogCrashUploader=0
-
-;============================================================
-;================== CONSOLE VARIABLES ======================= (many CVARs are purposely duplicated here in order to bypass game overrides on load)
-;============================================================
-[ConsoleVariables]
-r.FilmGrain=0                                  ; Delete this if you want to keep original Film Grain (both from here & [/Script/Engine.RendererSettings] top section)
-r.Tonemapper.GrainQuantization=1               ; Delete this if you want to keep original Film Grain (both from here & [/Script/Engine.RendererSettings] top section)
-r.MotionBlur.Amount=0.25                       ; Delete this if you want to keep original Motion Blur (both from here & [/Script/Engine.RendererSettings] top section)
-r.MotionBlur.Max=0.40                          ; Delete this if you want to keep original Motion Blur (both from here & [/Script/Engine.RendererSettings] top section)
-r.MotionBlurPause=1                            ; Delete this if you want to keep original Motion Blur (both from here & [/Script/Engine.RendererSettings] top section)
-r.MotionBlurPerObjectSize=0.6                  ; Delete this if you want to keep original Motion Blur (both from here & [/Script/Engine.RendererSettings] top section)
-r.MotionBlurQuality=4                          ; Delete this if you want to keep original Motion Blur (both from here & [/Script/Engine.RendererSettings] top section)
-r.MotionBlur.Scale=1.0                         ; Delete this if you want to keep original Motion Blur (both from here & [/Script/Engine.RendererSettings] top section)
-r.MotionBlur.Separate=1                        ; Delete this if you want to keep original Motion Blur (both from here & [/Script/Engine.RendererSettings] top section)
-r.NT.Lens.ChromaticAberration.Intensity=0      ; Delete this if you want to keep Chromatic Aberration (both from here & [/Script/Engine.RendererSettings] top section)
-r.SceneColorFringe.Max=0                       ; Delete this if you want to keep Chromatic Aberration (both from here & [/Script/Engine.RendererSettings] top section)
-r.SceneColorFringeQuality=0                    ; Delete this if you want to keep Chromatic Aberration (both from here & [/Script/Engine.RendererSettings] top section)
-a.ForceParallelAnimUpdate=1
-a.ParallelAnimEvaluation=1
-a.ParallelAnimInterpolation=1
-a.ParallelAnimUpdate=1
-a.ParallelBlendSpaceEvaluation=1
-a.ParallelTransitionEvaluation=1
-ai.AllowParallelQueries=1
-ai.DestroyNavDataInCleanUpAndMarkPendingKill=0
-AllowAsyncRenderThreadUpdatesDuringGamethreadUpdates=0
-Async.ParallelFor.YieldingTimeout=99
-AttemptStuckThreadResuscitation=1
-au.BakedAnalysisEnabled=0
-au.DisableParallelSourceProcessing=0
-au.voip.AlwaysPlayVoiceComponent=0
-AudioThread.AboveNormalPriority=1
-AudioThread.BatchAsyncBatchSize=256
-AudioThread.EnableBatchProcessing=1
-bAgreeToCrashUpload=0
-bAllowAsynchronousShaderCompiling=1
-bAllowAsyncRenderThreadUpdates=1
-bAllowCompilingThroughWorkerThreads=1
-bAllowMultiThreadedAnimationUpdate=1
-bAllowMultiThreadedShaderCompile=1
-bAllowShaderCompilingWorker=1
-bAllowThreadedRendering=1
-bAsyncShaderCompileWorkerThreads=1
-bCanBlueprintsTickByDefault=0
-bDisableMouseAcceleration=1
-bEnableMouseSmoothing=0
-bEnableMultiCoreRendering=1
-bEnableOptimizedShaderCompilation=1
-bEnableTelemetry=0
-bImplicitSend=0
-bOptimizeAnimBlueprintMemberVariableAccess=1
-bOptimizeForLocalShaderBuilds=1
-bPromptForRemoteDebugging=0
-bPromptForRemoteDebugOnEnsure=0
-bRawMouseInput=1
-bSmoothFrameRate=0
-bSupportsGPUScene=1
-bSupportsWaveOperations=1
-bUseAsyncComputeContext=1
-bUseBackgroundCompiling=1
-bViewAccelerationEnabled=0
-csv.trackWaitsGT=0
-csv.trackWaitsRT=0
-D3D12.AFRUseFramePacing=1
-D3D12.Aftermath=0
-D3D12.AllowPoolAllocateIndirectArgBuffers=1
-D3D12.AsyncDeferredDeletion=1
-D3D12.ExecuteContextInParallel=1
-D3D12.ForceThirtyHz=0
-D3D12.InsertOuterOcclusionQuery=1
-D3D12.MaxCommandsPerCommandList=20000
-D3D12.MaximumFrameLatency=1
-D3D12.MultithreadedCommandListBuilding=1
-D3D12.PSO.DriverOptimizedDiskCache=1
-D3D12.RayTracing.AllowSpecializedStateObjects=0
-D3D12.ResidencyManagement=1
-D3D12.VRAMBufferPoolDefrag.MaxCopySizePerFrame=16777216
-D3D12.VRAMBufferPoolDefrag=1
-D3D12.VRAMTexturePoolDefrag.MaxCopySizePerFrame=16777216
-D3D12.VRAMTexturePoolDefrag=1
-EnableMathOptimisations=1
-foliage.MaxOcclusionQueriesPerComponent=8
-foliage.MinOcclusionQueriesPerComponent=3
-FX.AllowAsyncTick=1
-fx.AllowFastPathFunctionLibrary=1
-FX.BatchAsync=1
-FX.BatchAsyncBatchSize=8
-fx.DeferrPSCDeactivation=1
-FX.EarlyScheduleAsync=1
-fx.EnableCircularAnimTrailDump=0
-fx.GPUSimulationTextureSizeX=512
-fx.GPUSimulationTextureSizeY=512
-FX.GPUSpawnWarningThreshold=99999999
-fx.Niagara.AsyncCompute=1
-fx.Niagara.DebugDraw.Enabled=0
-fx.Niagara.GpuComputeDebug.DrawDebugEnabled=0
-fx.Niagara.WarnComponentRenderCount=999999
-fx.NiagaraAllowAsyncWork=1
-fx.NiagaraAllowRuntimeScalabilityChanges=1
-fx.NiagaraBatcher.FreeBufferEarly=0
-fx.NiagaraParallelSpawn=1
-fx.NiagaraParallelUpdate=1
-fx.NiagaraRuntimeCycleHistorySize=30
-fx.ParticlePerfStats.Enabled=0
-fx.ScalabilityManParallelThreshold=25
-fx.ScalabilityMaxUpdatesPerFrame=25
-fx.SkipVectorVMBackendOptimizations=0
-gc.AllowParallelDestruction=1
-gc.AllowParallelGC=1
-gc.CreateGCClusters=1
-gc.MultithreadedDestructionEnabled=1
-GeometryCache.OffloadUpdate=1
-grass.MaxAsyncTasks=8
-grass.MaxCreatePerFrame=6
-grass.UseHaltonDistribution=1
-landscape.RenderNanite=1
-LevelSequence.InvalidBindingTagWarnings=0
-LogAI=all off
-LogAnalytics=all off
-LogAnimation=all off
-LogAudio=all off
-LogAudioCaptureCore=all off
-LogAudioMixer=all off
-LogBlueprint=all off
-LogChaosDD=all off
-LogConfig=all off
-LogCore=all off
-LogDerivedDataCache=all off
-LogDeviceProfileManager=all off
-LogEOSSDK=all off
-LogFab=all off
-LogFileCache=all off
-LogInit=all off
-LogInput=all off
-LogInteractiveProcess=all off
-LogLevelSequenceEditor=all off
-LogLinker=all off
-LogMemory=all off
-LogMemoryProfiler=all off
-LogMeshMerging=all off
-LogMeshReduction=all off
-LogMetaSound=all off
-LogNetwork=all off
-LogNetworkingProfiler=all off
-LogNFORDenoise=all off
-LogNiagara=all off
-LogNiagaraDebuggerClient=all off
-LogNNEDenoiser=all off
-LogNNERuntimeORT=all off
-LogOnline=all off
-LogOnlineEntitlement=all off
-LogOnlineEvents=all off
-LogOnlineFriend=all off
-LogOnlineGame=all off
-LogOnlineIdentity=all off
-LogOnlinePresence=all off
-LogOnlineSession=all off
-LogOnlineTitleFile=all off
-LogOnlineUser=all off
-LogPakFile=all off
-LogPhysics=all off
-LogPluginManager=all off
-LogPython=all off
-LogRenderer=all off
-LogRendererCore=all off
-LogRenderTargetPool=all off
-LogShaderCompiler=all off
-LogShaderCompilers=all off
-LogSlate=all off
-LogSourceControl=all off
-LogStreaming=all off
-LogStudioTelemetry=all off
-LogTargetPlatformManager=all off
-LogTelemetry=all off
-LogTemp=all off
-LogTextureEncodingSettings=all off
-LogTextureFormatManager=all off
-LogTextureFormatOodle=all off
-LogTimingProfiler=all off
-LogUObject=all off
-LogUObjectArray=all off
-LogUsd=all off
-LogVirtualization=all off
-LogVRS=all off
-LogWindows=all off
-LogWindowsTextInputMethodSystem=all off
-LogWorldPartition=all off
-LogXGEController=all off
-LogZenServiceInstance=all off
-memory.logGenericPlatformMemoryStats=0
-niagara.CreateShadersOnLoad=1
-NumUnusedShaderCompilingThreads=2
-p.AsyncSceneEnabled=1
-p.Chaos.PerParticleCollision.ISPC=1
-p.Chaos.Solver.Joint.UseSimd=1
-p.Chaos.Spherical.ISPC=1
-p.Chaos.Spring.ISPC=1
-p.Chaos.TriangleMesh.ISPC=1
-p.Chaos.VelocityField.ISPC=1
-p.Chaos.VisualDebuggerEnable=0
-p.RemoveFarBodiesFromBVH=1
-pakcache.CachePerPakFile=1
-pakcache.MaxRequestsToLowerLevel=3
-pakcache.UseNewTrim=1
-PixWinPlugin=all off
-PlatformFormat=OGG
-PlatformStreamingFormat=OGG
-PoolSizeVRAMPercentage=70
-r.AllowAsyncRenderThreadUpdatesDuringGamethreadUpdates=0
-r.AllowMultiThreadedShaderCreation=1
-r.AntiAliasingMethod=2
-r.AOAsyncBuildQueue=1
-r.AsyncCompute.AdaptiveBuffer=1
-r.AsyncCompute.ParallelDispatch=1
-r.AsyncCompute=1
-r.AsyncCreateLightPrimitiveInteractions=1
-r.AsyncPipelineCompile=1
-r.bForceGCAfterLevelStreamedOut=0
-r.Bloom.AsyncCompute=1    
-r.CompileShadersForDevelopment=0
-r.CookOutUnusedDetailModeComponents=1
-r.D3D.RemoveUnusedInterpolators=1
-r.D3D12.GPUCrashDebuggingMode=0
-r.D3D12.GPUTimeout=0
-r.DefaultFeature.AntiAliasing=2
-r.DistanceFields.ParallelAtlasUpdate=1
-r.DistanceFields.ParallelBuild=1
-r.DistanceFields.ParallelCulling=1
-r.DistanceFields.ParallelUpdate=1
-r.DontLimitOnBattery=1
-r.EnableAsyncComputeVolumetricFog=1
-r.EnableMultiThreadedRendering=1
-r.FidelityFX.FSR.RCAS=0
-r.FidelityFX.FSR2.Sharpness=0.0
-r.FidelityFX.FSR3.Sharpness=0.0
-r.FidelityFX.FSR4.Sharpness=0.0
-r.FidelityFX.RCAS.Sharpness=0
-r.FidelityFX.RCAS=0
-r.FogDensityVolumes.Parallel=1
-r.ForceParallelAnimUpdate=1
-r.GameThread.PriorityRedirectThreshold=3
-r.GPUCrash.Collectionenable=0
-r.GPUCrash.DataDepth=0
-r.GPUCrashDebugging.Aftermath.Callstack=0
-r.GPUCrashDebugging.Aftermath.Enabled=0
-r.GPUCrashDebugging.Aftermath.Markers=0
-r.GPUCrashDebugging=0
-r.GPUCrashDump=0
-r.GPUDefrag.AllowOverlappedMoves=1
-r.GPUDefrag.EnableTimeLimits=1
-r.GPUDefrag.MaxRelocations=10
-r.GPUDefrag.MaxRelocationsPerFrame=5
-r.GraphicsThread.EnableBackgroundThreads=1
-r.GraphicsThread.UseThreadedDestruction=1
-r.Grass.ParallelCull=1
-r.GTSyncType=2
-r.HZBOcclusion.Parallel=1
-r.InstanceCulling.OcclusionCull=1
-r.IO.DirectStorage.BatchingGranularity=64
-r.IO.DirectStorage.MinSizeKB=1024
-r.IO.UseDirectStorage=1
-r.IO.VirtualTextures=1
-r.Landscape.ParallelSectionUpdate=1
-r.Lumen.ASVGF.AsyncCompute=1
-r.Lumen.DiffuseIndirect.AsyncCompute=1
-r.Lumen.HardwareRayTracing.AsyncCompute=1
-r.Lumen.HardwareRayTracing.ShaderExecutionReordering=1
-r.Lumen.Reflections.RadianceCache=1
-r.Lumen.ScreenProbeGather.AsyncCompute=1
-r.Lumen.ScreenProbeGather.StochasticInterpolation=1
-r.Lumen.ScreenProbeGather.TemporalFilterProbes=1
-r.LumenScene.DirectLighting.OffscreenShadowing.TraceMeshSDFs=0
-r.LumenScene.FarField.OcclusionOnly=1
-r.LumenScene.Lighting.AsyncCompute=1
-r.LumenScene.MeshCardsPerTask=384
-r.LumenScene.ParallelUpdate=1
-r.LumenScene.PrimitivesPerTask=384
-r.LumenScene.SurfaceCache.Feedback.MinPageHits=32.0
-r.LumenScene.SurfaceCache.MaxFramesPerUpdate=4
-r.LumenScene.SurfaceCache.RemovesPerFrame=128
-r.Materials.ParallelCaching=1
-r.Materials.ParallelCompile=1
-r.Materials.ParallelUpdate=1
-r.MaxAnisotropy=16
-r.MegaLights.AsyncCompute.GenerateSamples=1
-r.MegaLights.AsyncCompute.Volume=1
-r.MegaLights.DirectionalLights=0
-r.MegaLights.RayTracing.SER=1
-r.MegaLights.Shadow.Cache.MaxAge=8
-r.MegaLights.Shadow.Cache=1
-r.MegaLights.Volume.GridPixelSize=16
-r.MeshDrawCommands.ParallelPassSetup=1
-r.MeshDrawCommands.UseParallelPassSetup=1
-r.Nanite.Builder.AsyncHelpers=1
-r.Nanite.CompressedStreamingPages=1
-r.Nanite.Culling.MinLOD=1
-r.Nanite.LargePageRectThreshold=512
-r.Nanite.MaterialVisibility.Async=1
-r.Nanite.MaxPixelsPerEdge=1.5
-r.Nanite.PrimeHZB=1
-r.Nanite.Streaming.Async=1
-r.Nanite.Streaming.AsyncCompute=1
-r.Nanite.Streaming.MaxPageInstallsPerFrame=32
-r.Nanite.Streaming.MaxPendingPages=32
-r.Nanite.VSMMeshShaderRasterization=1
-r.NGX.DLSS.DilateMotionVectors=0
-r.NGX.DLSS.PreferNISSharpen=0
-r.NGX.DLSS.Sharpness=0
-r.NIS.Enable=0
-r.Occlusion.ParallelPrimFetch=1
-r.ParallelAnimationCacheConversion=1
-r.ParallelAnimationCacheConversionAsync=1
-r.ParallelAnimationCacheStreaming=1
-r.ParallelAnimationCompression=1
-r.ParallelAnimationCompressionAsync=1
-r.ParallelAnimationEvaluation=1
-r.ParallelAnimationRetargeting=1
-r.ParallelAnimationRetargetingAsync=1
-r.ParallelAnimationStreaming=1
-r.ParallelAnimationStreamingAsync=1
-r.ParallelAnimationUpdate=1
-r.ParallelAsyncComputeSkinCache=1
-r.ParallelAsyncComputeTranslucency=1
-r.ParallelBasePass=1
-r.ParallelBatchDispatch=1
-r.ParallelCulling=1
-r.ParallelDestruction=1
-r.ParallelDistanceField=1
-r.ParallelDistributedScene=1
-r.ParallelGraphics=1
-r.ParallelInitViews=1
-r.ParallelLandscapeLayerUpdate=1
-r.ParallelLandscapeSplatAtlas=1
-r.ParallelLandscapeSplineSegmentCalc=1
-r.ParallelLandscapeSplineUpdate=1
-r.ParallelLightingBuild=1
-r.ParallelLightingComposition=1
-r.ParallelLightingInject=1
-r.ParallelLightingPropagation=1
-r.ParallelLightingSetup=1
-r.ParallelMeshBuildUseJobCulling=1
-r.ParallelMeshBuildUseJobMerging=1
-r.ParallelMeshDrawCommands=1
-r.ParallelMeshMerge=1
-r.ParallelMeshProcessing=1
-r.ParallelNavBoundsCalc=1
-r.ParallelNavBoundsInit=1
-r.ParallelNavBoundsUpdate=1
-r.ParallelNavOctreeUpdate=1
-r.ParallelParticleUpdate=1
-r.ParallelPhysicsScene=1
-r.ParallelPhysicsStepAsync=1
-r.ParallelPostProcessing=1
-r.ParallelPrePass=1
-r.ParallelReflectionCaptures=1
-r.ParallelReflectionEnvironment=1
-r.ParallelRendering=1
-r.ParallelRenderUploads=1
-r.ParallelSceneCapture=1
-r.ParallelSceneColorGather=1
-r.ParallelShaderCompile=1
-r.ParallelSkeletalClothBoundsCalc=1
-r.ParallelSkeletalClothGather=1
-r.ParallelSkeletalClothPrepareSim=1
-r.ParallelSkeletalClothSimulate=1
-r.ParallelSkeletalClothSkinning=1
-r.ParallelSkeletalClothUpdate=1
-r.ParallelSkeletalClothUpdateBounds=1
-r.ParallelSkeletalClothUpdateVerts=1
-r.ParallelTaskShaderCompilation=1
-r.ParallelTonemapping=1
-r.ParallelTranslucency=1
-r.ParallelVelocity=1
-r.ParallelZPrepass=1
-r.PipelineStateCache.AsyncCompileAfterTypes=1
-r.PostProcessAAQuality=4
-r.PreTileTextures=1
-r.RayTracing.Shadows.EnableTwoSidedGeometry=0
-r.RDG.AsyncClothTick=1
-r.RDG.AsyncCompute=1
-r.RDG.AsyncPipelineCompile=1
-r.RDG.ParallelExecute=1
-r.RDG.ParallelUpdateRenderGraph=1
-r.Renderer.UseGPUInstancing=1
-r.RenderThread.EnableTaskGraphThread=1
-r.RenderThread.Priority=2
-r.RHI.UseParallelDispatch=1
-r.RHICmdBalanceParallelLists=1
-r.RHICmdBuffer.EnableThreadedCompletion=1
-r.RHICmdBypass=0
-r.RHICmdUseParallelAlgorithms=1
-r.RHICmdUseThread=1
-r.RHIThread.Priority=2
-r.RHIThread=1
-r.ShaderCompiler.AllowDistributedCompilation=0
-r.ShaderLibrary.PrintExtendedStats=0
-r.ShaderPipelineCache.AsyncCompileRate=32
-r.ShaderPipelineCache.BackgroundBatchSize=4
-r.ShaderPipelineCache.BatchSize=30
-r.ShaderPipelineCache.BatchTime=16
-r.ShaderPipelineCache.Enabled=1
-r.ShaderPipelineCache.GameFileMaskEnabled=1
-r.ShaderPipelineCache.PrecompileBatchSize=30
-r.ShaderPipelineCache.PrecompileBatchTime=16
-r.ShaderPipelineCache.PrecompileFrameTime=50
-r.ShaderPipelineCache.PreOptimizeEnabled=1
-r.ShaderPipelineCache.StartupCache=1
-r.Shaders.OptimizePreload=1
-r.Shaders.Precompile=1
-r.Shadow.CacheWPOPrimitives=1
-r.Shadow.CSMCaching=1
-r.Shadow.Virtual.Cache.AllocateViaLRU=1
-r.Shadow.Virtual.Cache.MaxLightAgeSinceLastRequest=8
-r.Shadow.Virtual.Cache.StaticSeparate=1
-r.Shadow.Virtual.MegaLights.Cache=1
-r.Shadow.Virtual.NonNanite.IncludeInCoarsePages=0
-r.Shadow.Virtual.ParallelBuild=1
-r.Shadow.Virtual.ParallelProjection=1
-r.Shadow.Virtual.SMRT.SamplesPerRayDirectional=4
-r.Shadow.Virtual.SMRT.SamplesPerRayLocal=4
-r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque=1
-r.Skylight.RealTimeCapture.TimeSlice=1
-r.SkyLight.RealTimeReflectionCapture.TimeSlice=1
-r.SSS.Burley.EnableProfileIdCache=1
-r.StochasticLighting.AsyncCompute=1
-r.Streaming.AmortizeCPUToGPUCopy=1
-r.Streaming.Boost=1
-r.Streaming.BuildTextureStreamingDataOnLoad=1
-r.Streaming.DefragDynamicBounds=1
-r.Streaming.EnableAssetUpdateAbandons=1
-r.Streaming.FramesForFullUpdate=2
-r.Streaming.FullyLoadUsedTextures=0
-r.Streaming.HLODStrategy=0
-r.Streaming.LimitPoolSizeToVRAM=1
-r.Streaming.MinFudgeFactor=0.5
-r.Streaming.MinMipForSplitRequest=0
-r.Streaming.PredictiveBoost=1
-r.Streaming.PredictiveBoostHintSize=512
-r.Streaming.StressTest.ExtraAsyncLatency=0
-r.Streaming.UseAsyncRequestsForDDC=1
-r.Streaming.UseBackgroundThreadPool=1
-r.Streaming.UseFixedPoolSize=0
-r.Streaming.UseMaterialDataStreaming=1
-r.Streaming.UseNewMetrics=1
-r.Streaming.UsePerTextureBias=1
-r.Streamline.DilateMotionVectors=0
-r.Streamline.DLSS.Sharpness=0
-r.Streamline.NIS.Sharpness=0
-r.Streamline.TagUIColorAlpha=0
-r.Streamline.XeSS.Sharpness=0
-r.TemporalAA.Algorithm=1
-r.TemporalAA.Upsampling=1
-r.TemporalAACatmullRom=0
-r.TemporalAACurrentFrameWeight=0.2
-r.TemporalAAFilterSize=0.7
-r.TemporalAASamples=8
-r.TemporalAASharpness=0
-r.TextureStreaming.DiscardUnusedMips=1
-r.TextureStreaming.UseBackgroundThreadPool=1
-r.TextureStreaming.UseDeferredLock=1
-r.TextureStreaming=1
-r.ThreadedShaderCompilation=1
-r.Threading.ThreadPriority=3
-r.ThreadPool.BackgroundThreadPriority=0
-r.ThreadPool.EnableBackgroundThreads=1
-r.ThreadPool.EnableHighPriorityThreads=1
-r.Tonemapper.Sharpen=1.5
-r.TSR.ShadingRejection.Flickering.Period=3
-r.TSR.ShadingRejection.Flickering=1
-r.TSR.Velocity.Extrapolation=1
-r.UseAsyncShaderPrecompilation=1
-r.UseMultiThreadedRendering=1
-r.Velocity.Enable=1
-r.Velocity.OutputTranslucentClippedDepth.Supported=1
-r.Velocity.TemporalResponsiveness.Supported=1
-r.VolumetricFog.GridPixelSize=16
-r.VT.ParallelFeedbackTasks=1
-RawMouseInputEnabled=1
-RenderDocPlugin=all off
-RHI.ResourceTableCaching=1
-RHI.SyncAllowEarlyKick=1
-RHI.SyncThreshold=512
-s.AdaptiveAddToWorld.Enabled=1
-s.AllowParallelUObjectCreationFromRequests=1
-s.AsyncLoadingThreadEnabled=1
-s.AsyncLoadingThreadPriority=2
-s.AsyncLoadingTimeLimit=3.0
-s.GroupedComponentMovement.Enable=1
-s.IoDispatcherUseAsyncPriority=1
-s.MaxIncomingRequestsToStall=1
-s.MaxLevelRequestsAtOnceWhileInMatch=4
-s.MaxReadyRequestsToStallMB=0
-s.MinBulkDataSizeForAsyncLoading=0
-s.PriorityAsyncLoadingExtraTime=0.0
-s.PriorityLevelStreamingActorsUpdateExtraTime=0.0
-s.ProcessPrestreamingRequests=1
-s.UseUnifiedTimeBudgetForStreaming=1
-s.Zen.AllowAsyncIO=1
-Slate.bAllowThrottling=0
+r.RayTracing=0
+r.RayTracing=False
+r.RayTracing.GlobalIllumination=0
+r.RayTracing.Reflections=0
+r.RayTracing.Shadows=0
+r.RayTracing.SkyLight=0
+r.RayTracing.Translucency=0
+r.RayTracing.Hair=0
+r.RayTracing.AmbientOcclusion=0
+r.RayTracing.EnableMaterials=0
+r.RayTracing.Geometry.StaticMeshes=0
+r.RayTracing.Geometry.Landscape=0
+r.RayTracing.Geometry.InstancedStaticMeshes=0
+r.RayTracing.Geometry.SplineMeshes=0
+r.RayTracing.Geometry.NiagaraMeshes=0
+r.RayTracing.Geometry.GeometryCache=0
+r.RayTracing.ForceAllRayTracingEffects=0
+r.RayTracing.Culling=1
+r.DefaultFeature.AmbientOcclusion=False
+r.DefaultFeature.AmbientOcclusion=0
+r.DefaultFeature.MotionBlur=False
+r.DefaultFeature.MotionBlur=0
+r.DefaultFeature.LensFlare=False
+r.DefaultFeature.LensFlare=0
+r.AllowLandscapeShadows=0
+r.AllowLandscapeShadows=0
+r.ContactShadows=0
+r.ProjectedShadows=0
+r.Shadow.DistanceScale=0
+r.Shadow.PCF=0
+r.Shadow.PerObject=0
+r.Shadow.PerObject=0
+r.Shadow.WholeSceneShadows=0
+r.ShadowQuality=0
+r.Shadow.Virtual.Enabled=0
+r.VirtualShadowMap=0
+r.DepthOfFieldQuality=0
+r.LensFlareQuality=0
+r.SceneColorFringeQuality=0
+r.SSR.Temporal=0
+r.SSR.HalfResSceneColor=1
+r.Lumen.Reflections.Allow=0
+r.OneFrameThreadLag=1
+r.MotionBlurQuality=0
+r.MotionBlur.Amount=0
+r.RefractionQuality=0
+r.DistanceFieldShadows=0
+r.LightShafts=0
+r.DetailMode=0
+r.MaxAnisotropy=2
+r.DisableDistortion=1
+r.Distortion=0
+r.FilmGrain=0
+r.SeparateTranslucency=0
+r.GTAO.Downsample=1
+r.Tonemapper.GrainQuantization=0
+r.MotionBlur=0
+r.ReflectionQuality=0
+r.Reflections=0
+r.AmbientOcclusionLevels=0
 t.MaxFPS=0
-TaskGraph.Enable=1
-TaskGraph.EnableBackgroundWorkers=1
-TaskGraph.EnableCompaction=1
-TaskGraph.EnableFastScheduler=1
-TaskGraph.EnableForkJoin=1
-TaskGraph.EnableThreaded=1
-TaskGraph.EnableThreadPriorities=1
-TaskGraph.PrintBroadcastWarnings=0
-tick.AllowAsyncTickDispatch=1
-TimerManager.DumpTimerLogResolveVirtualFunctions=0
-TimerManager.DumpTimerLogSymbolNames=0
-UseAllCores=1
-vm.FreeUnoptimizedByteCode=1
-vm.OptimizeVMByteCode=1
-WorkerThreadPriority=0
-wp.Runtime.HLOD.WarmupEnabled=1
-wp.Runtime.HLOD.WarmupNanite=1
-wp.Runtime.HLOD.WarmupVT=1
-wp.Runtime.HLODStreaming.Async=1
-wp.Runtime.HLODStreaming=1
-wp.Runtime.LevelStreamingContinuouslyIncrementalGCWhileLevelsPendingPurgeForWP=128
-wp.Runtime.PartitionStreaming.Async=1
-wp.Runtime.UpdateStreaming.UseAsyncWorkloadProfile=1
-wp.Runtime.UpdateStreamingStateTimeLimit=0.25
 
-;============================================================
-;================== CUSTOM/OPTIONAL SETTINGS ================
-;============================================================
-; You can add other custom CVARs/Sections below
+[/Script/Engine.GameUserSettings]
+FrameRateLimit=0.000000
 
+[Core.System]
+Paths=../../../Engine/Content
+Paths=%GAMEDIR%Content
+Paths=../../../Engine/Plugins/2D/Paper2D/Content
+Paths=../../../Engine/Plugins/Animation/ACLPlugin/Content
+Paths=../../../Engine/Plugins/Animation/AnimationWarping/Content
+Paths=../../../Engine/Plugins/Animation/ControlRigSpline/Content
+Paths=../../../Engine/Plugins/Animation/ControlRig/Content
+Paths=../../../Engine/Plugins/Animation/IKRig/Content
+Paths=../../../Engine/Plugins/Animation/MotionWarping/Content
+Paths=../../../Engine/Plugins/Bridge/Content
+Paths=../../../Engine/Plugins/Compositing/OpenColorIO/Content
+Paths=../../../Engine/Plugins/Developer/AnimationSharing/Content
+Paths=../../../Engine/Plugins/Developer/Concert/ConcertSync/ConcertSyncClient/Content
+Paths=../../../Engine/Plugins/Editor/BlueprintHeaderView/Content
+Paths=../../../Engine/Plugins/Editor/ConsoleVariablesEditor/Content
+Paths=../../../Engine/Plugins/Editor/GeometryMode/Content
+Paths=../../../Engine/Plugins/Editor/ModelingToolsEditorMode/Content
+Paths=../../../Engine/Plugins/Editor/ObjectMixer/LightMixer/Content
+Paths=../../../Engine/Plugins/Editor/ObjectMixer/ObjectMixer/Content
+Paths=../../../Engine/Plugins/Editor/SpeedTreeImporter/Content
+Paths=../../../Engine/Plugins/Editor/UVEditor/Content
+Paths=../../../Engine/Plugins/Enterprise/DatasmithContent/Content
+Paths=../../../Engine/Plugins/Enterprise/GLTFExporter/Content
+Paths=../../../Engine/Plugins/Experimental/AnimToTexture/Content
+Paths=../../../Engine/Plugins/Experimental/Animation/PoseSearch/Content
+Paths=../../../Engine/Plugins/Experimental/ChaosCaching/Content
+Paths=../../../Engine/Plugins/Experimental/ChaosClothEditor/Content
+Paths=../../../Engine/Plugins/Experimental/ChaosNiagara/Content
+Paths=../../../Engine/Plugins/Experimental/ChaosSolverPlugin/Content
+Paths=../../../Engine/Plugins/Experimental/ColorCorrectRegions/Content
+Paths=../../../Engine/Plugins/Experimental/Dataflow/Content
+Paths=../../../Engine/Plugins/Experimental/FullBodyIK/Content
+Paths=../../../Engine/Plugins/Experimental/GeometryCollectionPlugin/Content
+Paths=../../../Engine/Plugins/Experimental/PythonScriptPlugin/Content
+Paths=../../../Engine/Plugins/Experimental/ToolPresets/Content
+Paths=../../../Engine/Plugins/FX/CascadeToNiagaraConverter/Content
+Paths=../../../Engine/Plugins/FX/Niagara/Content
+Paths=../../../Engine/Plugins/Fab/Content
+Paths=../../../Engine/Plugins/Interchange/Runtime/Content
+Paths=../../../Engine/Plugins/Media/MediaCompositing/Content
+Paths=../../../Engine/Plugins/Media/MediaPlate/Content
+Paths=../../../Engine/Plugins/MovieScene/MovieRenderPipeline/Content
+Paths=../../../Engine/Plugins/MovieScene/SequencerScripting/Content
+Paths=../../../Engine/Plugins/Runtime/AudioSynesthesia/Content
+Paths=../../../Engine/Plugins/Runtime/CommonUI/Content
+Paths=../../../Engine/Plugins/Runtime/GeometryProcessing/Content
+Paths=../../../Engine/Plugins/Runtime/HDRIBackdrop/Content
+Paths=../../../Engine/Plugins/Runtime/MeshModelingToolset/Content
+Paths=../../../Engine/Plugins/Runtime/OpenXR/Content
+Paths=../../../Engine/Plugins/Runtime/ResonanceAudio/Content
+Paths=../../../Engine/Plugins/Runtime/RigVM/Content
+Paths=../../../Engine/Plugins/Runtime/SoundUtilities/Content
+Paths=../../../Engine/Plugins/Runtime/Synthesis/Content
+Paths=../../../Engine/Plugins/Runtime/nDisplayModularFeatures/Content
+Paths=../../../Engine/Plugins/StatsIntegration/Content
+Paths=../../../Engine/Plugins/Tests/AutomationDriverTests/Content
+Paths=../../../Engine/Plugins/TraceUtilities/Content
+Paths=../../../Engine/Plugins/VirtualProduction/Takes/Content
+Paths=../../../ReadyOrNot/Plugins/AMRagdoll/Content
+Paths=../../../ReadyOrNot/Plugins/BasicTestPlugin/Content
+Paths=../../../ReadyOrNot/Plugins/BenchmarkTool/Content
+Paths=../../../ReadyOrNot/Plugins/CustomAnimNode/Content
+Paths=../../../ReadyOrNot/Plugins/CustomInterfaceModule/Content
+Paths=../../../ReadyOrNot/Plugins/DevMenu/Content
+Paths=../../../ReadyOrNot/Plugins/FMODStudioNiagara/Content
+Paths=../../../ReadyOrNot/Plugins/FMODStudio/Content
+Paths=../../../ReadyOrNot/Plugins/FSR3/Content
+Paths=../../../ReadyOrNot/Plugins/IconStudio/Content
+Paths=../../../ReadyOrNot/Plugins/JsonTests/Content
+Paths=../../../ReadyOrNot/Plugins/ModioComponentUI/Content
+Paths=../../../ReadyOrNot/Plugins/Modio/Content
+Paths=../../../ReadyOrNot/Plugins/Nvidia/DLSS/Content
+Paths=../../../ReadyOrNot/Plugins/ObjectPooler/Content
+Paths=../../../ReadyOrNot/Plugins/OptiTrack/OptitrackLiveLink/Content
+Paths=../../../ReadyOrNot/Plugins/ProAimAssistPlugin/Content
+Paths=../../../ReadyOrNot/Plugins/ReadyOrNotTests/Content
+Paths=../../../ReadyOrNot/Plugins/Simplygon/Content
+Paths=../../../ReadyOrNot/Plugins/SkinnedDecalComponent/Content
+Paths=../../../ReadyOrNot/Plugins/UnrealAssetAutomation/Content
+Paths=../../../ReadyOrNot/Plugins/VictoryPlugin/Content
+Paths=../../../ReadyOrNot/Plugins/WinLibScePad/Content
 
-[Engine.InputSettings]
-bDisableMouseAcceleration=1
-bEnableMouseSmoothing=0
-bRawMouseInput=1
-bViewAccelerationEnabled=0
-RawMouseInputEnabled=1
+[WindowsApplication.Accessibility]
+StickyKeysHotkey=False
+ToggleKeysHotkey=False
+FilterKeysHotkey=False
+StickyKeysConfirmation=False
+ToggleKeysConfirmation=False
+FilterKeysConfirmation=False
 
-[TextureStreaming]
-PoolSizeVRAMPercentage=60
+ploading Engine.ini…]()
+}
 
-[/Script/Engine.Engine]
-bSmoothFrameRate=0
+Engine.ini que uso{
+[Upl[Core.System]
+Paths=../../../Engine/Content
+Paths=%GAMEDIR%Content
+Paths=../../../Engine/Plugins/2D/Paper2D/Content
+Paths=../../../Engine/Plugins/Animation/ACLPlugin/Content
+Paths=../../../Engine/Plugins/Animation/AnimationWarping/Content
+Paths=../../../Engine/Plugins/Animation/ControlRigSpline/Content
+Paths=../../../Engine/Plugins/Animation/ControlRig/Content
+Paths=../../../Engine/Plugins/Animation/IKRig/Content
+Paths=../../../Engine/Plugins/Animation/MotionWarping/Content
+Paths=../../../Engine/Plugins/Bridge/Content
+Paths=../../../Engine/Plugins/Compositing/OpenColorIO/Content
+Paths=../../../Engine/Plugins/Developer/AnimationSharing/Content
+Paths=../../../Engine/Plugins/Developer/Concert/ConcertSync/ConcertSyncClient/Content
+Paths=../../../Engine/Plugins/Editor/BlueprintHeaderView/Content
+Paths=../../../Engine/Plugins/Editor/ConsoleVariablesEditor/Content
+Paths=../../../Engine/Plugins/Editor/GeometryMode/Content
+Paths=../../../Engine/Plugins/Editor/ModelingToolsEditorMode/Content
+Paths=../../../Engine/Plugins/Editor/ObjectMixer/LightMixer/Content
+Paths=../../../Engine/Plugins/Editor/ObjectMixer/ObjectMixer/Content
+Paths=../../../Engine/Plugins/Editor/SpeedTreeImporter/Content
+Paths=../../../Engine/Plugins/Editor/UVEditor/Content
+Paths=../../../Engine/Plugins/Enterprise/DatasmithContent/Content
+Paths=../../../Engine/Plugins/Enterprise/GLTFExporter/Content
+Paths=../../../Engine/Plugins/Experimental/AnimToTexture/Content
+Paths=../../../Engine/Plugins/Experimental/Animation/PoseSearch/Content
+Paths=../../../Engine/Plugins/Experimental/ChaosCaching/Content
+Paths=../../../Engine/Plugins/Experimental/ChaosClothEditor/Content
+Paths=../../../Engine/Plugins/Experimental/ChaosNiagara/Content
+Paths=../../../Engine/Plugins/Experimental/ChaosSolverPlugin/Content
+Paths=../../../Engine/Plugins/Experimental/ColorCorrectRegions/Content
+Paths=../../../Engine/Plugins/Experimental/Dataflow/Content
+Paths=../../../Engine/Plugins/Experimental/FullBodyIK/Content
+Paths=../../../Engine/Plugins/Experimental/GeometryCollectionPlugin/Content
+Paths=../../../Engine/Plugins/Experimental/PythonScriptPlugin/Content
+Paths=../../../Engine/Plugins/Experimental/ToolPresets/Content
+Paths=../../../Engine/Plugins/FX/CascadeToNiagaraConverter/Content
+Paths=../../../Engine/Plugins/FX/Niagara/Content
+Paths=../../../Engine/Plugins/Fab/Content
+Paths=../../../Engine/Plugins/Interchange/Runtime/Content
+Paths=../../../Engine/Plugins/Media/MediaCompositing/Content
+Paths=../../../Engine/Plugins/Media/MediaPlate/Content
+Paths=../../../Engine/Plugins/MovieScene/MovieRenderPipeline/Content
+Paths=../../../Engine/Plugins/MovieScene/SequencerScripting/Content
+Paths=../../../Engine/Plugins/Runtime/AudioSynesthesia/Content
+Paths=../../../Engine/Plugins/Runtime/CommonUI/Content
+Paths=../../../Engine/Plugins/Runtime/GeometryProcessing/Content
+Paths=../../../Engine/Plugins/Runtime/HDRIBackdrop/Content
+Paths=../../../Engine/Plugins/Runtime/MeshModelingToolset/Content
+Paths=../../../Engine/Plugins/Runtime/OpenXR/Content
+Paths=../../../Engine/Plugins/Runtime/ResonanceAudio/Content
+Paths=../../../Engine/Plugins/Runtime/RigVM/Content
+Paths=../../../Engine/Plugins/Runtime/SoundUtilities/Content
+Paths=../../../Engine/Plugins/Runtime/Synthesis/Content
+Paths=../../../Engine/Plugins/Runtime/nDisplayModularFeatures/Content
+Paths=../../../Engine/Plugins/StatsIntegration/Content
+Paths=../../../Engine/Plugins/Tests/AutomationDriverTests/Content
+Paths=../../../Engine/Plugins/TraceUtilities/Content
+Paths=../../../Engine/Plugins/VirtualProduction/Takes/Content
+Paths=../../../ReadyOrNot/Plugins/AMRagdoll/Content
+Paths=../../../ReadyOrNot/Plugins/BasicTestPlugin/Content
+Paths=../../../ReadyOrNot/Plugins/BenchmarkTool/Content
+Paths=../../../ReadyOrNot/Plugins/CustomAnimNode/Content
+Paths=../../../ReadyOrNot/Plugins/CustomInterfaceModule/Content
+Paths=../../../ReadyOrNot/Plugins/DevMenu/Content
+Paths=../../../ReadyOrNot/Plugins/FMODStudioNiagara/Content
+Paths=../../../ReadyOrNot/Plugins/FMODStudio/Content
+Paths=../../../ReadyOrNot/Plugins/FSR3/Content
+Paths=../../../ReadyOrNot/Plugins/IconStudio/Content
+Paths=../../../ReadyOrNot/Plugins/JsonTests/Content
+Paths=../../../ReadyOrNot/Plugins/ModioComponentUI/Content
+Paths=../../../ReadyOrNot/Plugins/Modio/Content
+Paths=../../../ReadyOrNot/Plugins/Nvidia/DLSS/Content
+Paths=../../../ReadyOrNot/Plugins/ObjectPooler/Content
+Paths=../../../ReadyOrNot/Plugins/OptiTrack/OptitrackLiveLink/Content
+Paths=../../../ReadyOrNot/Plugins/ProAimAssistPlugin/Content
+Paths=../../../ReadyOrNot/Plugins/ReadyOrNotTests/Content
+Paths=../../../ReadyOrNot/Plugins/Simplygon/Content
+Paths=../../../ReadyOrNot/Plugins/SkinnedDecalComponent/Content
+Paths=../../../ReadyOrNot/Plugins/UnrealAssetAutomation/Content
+Paths=../../../ReadyOrNot/Plugins/VictoryPlugin/Content
+Paths=../../../ReadyOrNot/Plugins/WinLibScePad/Content
+Paths=../../../ReadyOrNot/Plugins/GameFeatures/ReadyOrNotDevContent/Content
+Paths=../../../ReadyOrNot/Plugins/GameFeatures/ReadyOrNotDLC6/Content
+Paths=../../../ReadyOrNot/Plugins/GameFeatures/ReadyOrNotDLC5/Content
+Paths=../../../ReadyOrNot/Plugins/GameFeatures/ReadyOrNotDLC4/Content
+Paths=../../../ReadyOrNot/Plugins/GameFeatures/ReadyOrNotDLC3/Content
+Paths=../../../ReadyOrNot/Plugins/GameFeatures/ReadyOrNotDLC2/Content
+Paths=../../../ReadyOrNot/Plugins/GameFeatures/ReadyOrNotDLC1/Content
 
-[/Script/Engine.RendererSettings]
-r.AsyncCompute=1
-r.UseAsyncShaderPrecompilation=1
-r.TextureStreaming.UseBackgroundThreadPool=1
-r.Streaming.AmortizeCPUToGPUCopy=1
-r.Streaming.LimitPoolSizeToVRAM=1
-r.D3D12.PSO.DiskCache=1
-r.D3D12.PSO.DriverOptimizedDiskCache=1
+[WindowsApplication.Accessibility]
+StickyKeysHotkey=False
+ToggleKeysHotkey=False
+FilterKeysHotkey=False
+StickyKeysConfirmation=False
+ToggleKeysConfirmation=False
+FilterKeysConfirmation=False
 
-[/Script/Engine.StreamingSettings]
-s.AsyncLoadingTimeLimit=2.0 
-
-[ShaderPipelineCache]
-r.ShaderPipelineCache.Enabled=1
-r.ShaderPipelineCache.StartupCache=0
-r.ShaderPipelineCache.BatchSize=30
-r.ShaderPipelineCache.BatchTime=16
-
-[SystemSettings]
-r.MotionBlurQuality=4
-r.MotionBlur.Amount=0.15
-r.MotionBlur.Max=1
+oading Engine.ini…]()
+}
